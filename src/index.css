@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Mona+Sans:ital,wght@0,200..900;1,200..900&display=swap");
+
+@import "tailwindcss";
+
+
+@font-face {
+    font-family: "Modern Negra";
+    src: url("/fonts/Modern Negra Demo.ttf") format("truetype");
+}
+
+@theme {
+    --color-primary: #54BD95;
+
+    --color-white-100: #F8F8FA;
+
+    /* Text */
+    --color-text-active: #000000;
+    --color-text-muted: #A6A6A6;
+
+    --font-sans: "Mona Sans", sans-serif;
+    --font-modern-negra: "Modern Negra", sans-serif;
+    --font-serif: "DM Serif Text", serif;
+}
+
+
+
+
+html,
+body {
+    width: 100%;
+    background-color: #F9F8FE;
+    color: #A6A6A6;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+@utility bg-brand-gradient {
+  background: linear-gradient(
+    290deg,
+    rgba(210, 240, 229, 1) 0%,
+    rgba(255, 255, 255, 1) 25%,
+    rgba(255, 255, 255, 1) 75%,
+    rgba(210, 240, 229, 1) 100%
+  );
+}
+
+@utility bg-brand-gradient2 {
+   background: linear-gradient(
+    290deg,
+    rgba(210, 240, 229, 1) 0%,
+    rgba(255, 255, 255, 1) 50%,
+    rgba(255, 255, 255, 1) 100%
+  );
+}
+
+
+
+
+@utility page-bg {
+  @apply min-h-screen w-full px-6 py-12 md:px-12 lg:px-24 bg-white-100;
+  padding-top: 4rem; /* equal to navbar height */
+}
+
+
+@utility page-container {
+  @apply min-h-screen w-full px-4 sm:px-6 md:px-8 lg:px-24;
+  padding-top: 5rem; /* adjust to match navbar height */
+}
+
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@utility animate-marquee {
+  animation: marquee 22s linear infinite;
+}
+
+
+
